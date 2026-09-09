@@ -1,0 +1,62 @@
+# Samsung proprietary model files (NEVER commit) -----------------------------
+# These are extracted from Samsung Gallery and remain Samsung's IP.
+# Each user extracts their own via `samsung-face-trace extract-models`.
+samsung_models/
+samsung_models_*/
+*.param
+*.param.bin
+**/*.bin
+**/*.so
+**/*.tflite
+**/cmh.db
+**/cmh.db-shm
+**/cmh.db-wal
+**/face_data
+
+# Python -----------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so.[0-9]*
+*.egg-info/
+*.egg
+.eggs/
+build/
+dist/
+.installed.cfg
+pip-wheel-metadata/
+MANIFEST
+
+# Test / type-check caches -----------------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+.coverage.*
+.tox/
+.nox/
+
+# Editors / OS -----------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs / temp ------------------------------------------------------------------
+*.log
+.tmp/
+tmp/
+
+# JSON outputs from match runs (user data) -------------------------------------
+result*.json
+match_*.json
+test_result*.json
+
+# Local virtualenvs ------------------------------------------------------------
+.venv/
+venv/
+env/
+.python-version
