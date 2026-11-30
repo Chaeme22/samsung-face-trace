@@ -354,7 +354,13 @@ This tool is the official reference implementation accompanying our research pap
 * **Title:** *Erased Photos, Surviving Faces: On-device AI Residue as a New Class of Digital Evidence in Samsung Gallery*
 * **Authors:** ChaeMin Park, JuHwan Park, and Dohyun Kim
 * **Journal:** *Forensic Science International: Digital Investigation* (Elsevier, 2026) — [DOI: 10.1016/j.fsidi.2026.302183](https://doi.org/10.1016/j.fsidi.2026.302183)
-* **Conference:** DFRWS APAC 2026 (Singapore) — 🏆 **Best Paper Award** ([View Award Certificate (PDF)](DFRWS%20APAC%202026%20BEST%20PAPER%20AWARD.pdf))
+* **Conference:** DFRWS APAC 2026 (Singapore) — 🏆 **Best Paper Award**
+
+<p align="center">
+  <img src="DFRWS%20APAC%202026%20BEST%20PAPER%20AWARD.png" alt="DFRWS APAC 2026 Best Paper Award Certificate" width="480" />
+  <br />
+  <em>Best Paper Award Certificate at DFRWS APAC 2026</em>
+</p>
 
 ### Reproducibility
 Running `samsung-face-trace match` against the snapshots released with the paper reproduces every match decision reported in the experimental section. The release tag [`v0.1.0`](https://github.com/Chaeme22/samsung-face-trace/releases/tag/v0.1.0) is the permanent citation anchor.
@@ -371,9 +377,7 @@ If you use `samsung-face-trace` or refer to our findings in your research, pleas
   doi       = {10.1016/j.fsidi.2026.302183},
   publisher = {Elsevier}
 }
-
----
-
+```
 ## License
 
 MIT — see `LICENSE`. Note: the Samsung ncnn models extracted by
