@@ -1,5 +1,9 @@
 # samsung-face-trace
 
+[![Award](https://img.shields.io/badge/DFRWS%20APAC%202026-Best%20Paper%20Award-gold?style=flat-square&logo=trophy)](https://dfrws.org/)
+[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.fsidi.2026.302183-blue?style=flat-square)](https://doi.org/10.1016/j.fsidi.2026.302183)
+[![Release](https://img.shields.io/badge/Release-v0.1.0-green?style=flat-square)](https://github.com/Chaeme22/samsung-face-trace/releases/tag/v0.1.0)
+
 Forensic replication of Samsung Gallery's on-device face-recognition pipeline.
 
 Given an external photo of a person, this tool decides whether the
@@ -343,20 +347,30 @@ samsung-face-trace/
 
 ---
 
-## Reproducibility (paper)
+## Publication & Award
 
-This tool is the reference implementation accompanying:
+This tool is the official reference implementation accompanying our research paper published in **Forensic Science International: Digital Investigation (SCIE)** and presented at **DFRWS APAC 2026**, where it received the **Best Paper Award**.
 
-> *"Surrounding-person identification and relationship analysis using
-> Samsung Gallery face recognition artifacts."*
+* **Title:** *Erased Photos, Surviving Faces: On-device AI Residue as a New Class of Digital Evidence in Samsung Gallery*
+* **Authors:** ChaeMin Park, JuHwan Park, and Dohyun Kim
+* **Journal:** *Forensic Science International: Digital Investigation* (Elsevier, 2026) — [DOI: 10.1016/j.fsidi.2026.302183](https://doi.org/10.1016/j.fsidi.2026.302183)
+* **Conference:** DFRWS APAC 2026 (Singapore) — 🏆 **Best Paper Award** ([View Award Certificate (PDF)](DFRWS%20APAC%202026%20BEST%20PAPER%20AWARD.pdf))
 
-Running `samsung-face-trace match` against the snapshots released with
-the paper reproduces every match decision reported in the experimental
-section. The release tag `v0.1.0` is the citation anchor:
+### Reproducibility
+Running `samsung-face-trace match` against the snapshots released with the paper reproduces every match decision reported in the experimental section. The release tag [`v0.1.0`](https://github.com/Chaeme22/samsung-face-trace/releases/tag/v0.1.0) is the permanent citation anchor.
 
-```
-https://github.com/Chaeme22/samsung-face-trace/releases/tag/v0.1.0
-```
+### Citation
+If you use `samsung-face-trace` or refer to our findings in your research, please cite:
+
+```bibtex
+@article{park2026erased,
+  title     = {Erased Photos, Surviving Faces: On-device AI Residue as a New Class of Digital Evidence in Samsung Gallery},
+  author    = {Park, ChaeMin and Park, JuHwan and Kim, Dohyun},
+  journal   = {Forensic Science International: Digital Investigation},
+  year      = {2026},
+  doi       = {10.1016/j.fsidi.2026.302183},
+  publisher = {Elsevier}
+}
 
 ---
 
